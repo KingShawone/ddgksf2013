@@ -1,19 +1,19 @@
 [![Stars](https://img.shields.io/github/stars/KingShawone/ddgksf2013)](https://github.com/KingShawone/KingShawone/stargazers)
 [![Fork](https://img.shields.io/github/forks/KingShawone/ddgksf2013)](https://github.com/KingShawone/KingShawone/network/members)
 [![Commit](https://img.shields.io/github/commit-activity/m/KingShawone/ddgksf2013?label=Commits)](https://github.com/KingShawone/KingShawone/commits/master)
-[![Telegram](https://img.shields.io/badge/Telegram-Channel-33A8E3)](https://t.me/ddgksf2021)
 [![Issues](https://img.shields.io/github/issues/KingShawone/ddgksf2013)](https://github.com/KingShawone/KingShawone/issues)
 [![](https://img.shields.io/github/last-commit/KingShawone/ddgksf2013)](https://github.com/ddgksf2013)
-[![](https://img.shields.io/github/followers/ddgksf2013?label=follow&style=social)](https://github.com/ddgksf2013)
+[![](https://img.shields.io/github/followers/KingShawone?label=follow&style=social)](https://github.com/KingShawone)
+
+> 本库为 KingShawone 的个人备份，原作者为 ddgksf2013（墨鱼）；资源链接已指向本账号下的 fork。
 
 
 ## 墨魚手記 [Update on 2026-10-31](https://github.com/KingShawone/Rewrite)  
-### Tg 通知頻道 👉🏻[Cuttlefishの自留地](https://t.me/ddgksf2021)👈🏻  
 ![Since](https://img.shields.io/badge/Since-2025年8月5日-blue)
-[![Hits](https://hits.sh/github.com/ddgksf2013.svg.svg?label=Visitor%20Count)](https://hits.sh/github.com/ddgksf2013.svg/)
+[![Hits](https://hits.sh/github.com/KingShawone.svg.svg?label=Visitor%20Count)](https://hits.sh/github.com/KingShawone.svg/)
 
 
-![Cuttlefish's GitHub stats](https://github-readme-stats.vercel.app/api?username=ddgksf2013&show_icons=true&count_private=true&theme=vue)  
+![Cuttlefish's GitHub stats](https://github-readme-stats.vercel.app/api?username=KingShawone&show_icons=true&count_private=true&theme=vue)  
 <p align="left">
   <img src="https://m3-markdown-badges.vercel.app/stars/8/2/KingShawone/ddgksf2013" height="22">
 </p>
@@ -24,7 +24,7 @@
 
 ## 1️⃣QuantumultX 小白2.0配置：
 * 配置更新时间：2026-10-11
-* 墨鱼自用QX配置 [***Cuttlefish.conf***](https://ddgksf2013.top/Profile/QuantumultX.conf) 
+* 墨鱼自用QX配置 [***Cuttlefish.conf***](https://raw.githubusercontent.com/KingShawone/ddgksf2013/main/mirrored/Profile/QuantumultX.conf) 
 * 上述配置支持QuantumultX商店最新版，包括图标库订阅、超级VIP、旧版应用推荐、IOS更新屏蔽、智能分流、墨鱼去开屏2.0、各种APP净化、Boxjs订阅、流媒体解锁查询、高德地图知乎去广告...
 * 可借助 idayer 为 GitHub 加速：在 ```https://raw.githubusercontent.com/``` 前添加 ```https://gh.idayer.com/```
 * 更多懒人配置请狠狠的 [***Click me***](https://github.com/KingShawone/Profile)
@@ -32,7 +32,7 @@
 
 ## 2️⃣QuantumultX 分流：
 * 网易云音乐分流 [*NeteaseMusic.list*](https://github.com/KingShawone/Filter/raw/master/NeteaseMusic.list)
-* 自用 ChatGPT 分流 [*OpenAi.list*](https://ddgksf2013.top/filter/Ai.yaml)
+* 自用 ChatGPT 分流 [*OpenAi.list*](https://raw.githubusercontent.com/KingShawone/ddgksf2013/main/mirrored/filter/Ai.yaml)
 * IP隐藏の分流[不建议使用] [*Anti-ip.list*](https://github.com/KingShawone/Filter/raw/master/anti-ip-attribution.list)
 * Emby分流 [*Emby.list*](https://github.com/KingShawone/Filter/blob/master/Emby.list)
 * 苹果手机Apple Intelligence 分流[*AppleIntelligence.list*](https://raw.githubusercontent.com/KingShawone/Filter/refs/heads/master/AppleIntelligence.list)
@@ -43,7 +43,7 @@
     <tr> <th> 类别 </th> <th> 序号 </th> <th> 功能 </th> <th> 链接 </th> <th> 作者 </th> </tr >
     <tr>
 		<td rowspan="11"><strong>会员解锁</strong></td>
-		<td > 1</td> <td > 哔哩哔哩广告净化</td> <td ><a href="https://ddgksf2013.top/rewrite/BiliBiliAds.conf"><em>BilibiliVip.conf</em></a></td><td>ddgksf2013</td>
+		<td > 1</td> <td > 哔哩哔哩广告净化</td> <td ><a href="https://ddgksf2013.top/rewrite/BiliBiliAds.conf"><em>BilibiliVip.conf</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>	
 	<tr>
 		<td > 2 </td> <td > Spotify会员 </td> <td ><a href="https://raw.githubusercontent.com/app2smile/rules/master/module/spotify.conf"><em>SpotifyPro.conf</em></a></td><td>app2smile</td>
@@ -52,28 +52,28 @@
 		<td > 3</td> <td > 墨鱼专属VIP </td> <td ><a href="https://github.com/KingShawone/dev/raw/master/ForOwnUse.conf"><em>ForOwnUse.conf</em></a></td><td>ddgksf2013</td>
     </tr>
 	<tr>
-		<td > 4 </td> <td ><strong>酷我SVIP+净化</strong> </td> <td ><a href="https://ddgksf2013.top/scripts/kkmusic.vip.js"><em>kuwomusic.vip.js</em></a></td><td>ddgksf2013</td>
+		<td > 4 </td> <td ><strong>酷我SVIP+净化</strong> </td> <td ><a href="https://ddgksf2013.top/scripts/kkmusic.vip.js"><em>kuwomusic.vip.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
 		<td > 5 </td> <td > <s>财新周刊VIP</s><br>官方停止运营 </td> <td ><a href="https://github.com/KingShawone/MoYu/raw/master/CaiXinZhouKanProCrack.js"><em>CXZK.vip.js</em></a></td><td>ddgksf2013</td>
     </tr>
 	<tr>
-		<td > 6 </td> <td > Nicegram高级版<br> </td> <td ><a href="https://ddgksf2013.top/scripts/nicegram.vip.js"><em>Nicegram.pro.js</em></a></td><td>ddgksf2013</td>
+		<td > 6 </td> <td > Nicegram高级版<br> </td> <td ><a href="https://ddgksf2013.top/scripts/nicegram.vip.js"><em>Nicegram.pro.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
-		<td > 7 </td> <td > RevenueCat多合一 </td> <td ><a href="https://ddgksf2013.top/scripts/revenuecat.vip.js"><em>revenuecat.js</em></a></td><td>ddgksf2013</td>
+		<td > 7 </td> <td > RevenueCat多合一 </td> <td ><a href="https://ddgksf2013.top/scripts/revenuecat.vip.js"><em>revenuecat.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
-		<td > 8 </td> <td > BuyiTunes多合一 </td> <td ><a href="https://ddgksf2013.top/scripts/buyitunes.vip.js"><em>buyitunes.js</em></a></td><td>ddgksf2013</td>
+		<td > 8 </td> <td > BuyiTunes多合一 </td> <td ><a href="https://ddgksf2013.top/scripts/buyitunes.vip.js"><em>buyitunes.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
 		<td > 9 </td> <td > Emby解锁 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/Function/EmbyPlugin.conf"><em>EmbyPlugin.conf</em></a></td><td>rartv</td>
     </tr>
 	<tr>
-		<td > 10 </td> <td > <s>端传媒VIP[已失效]</s> </td> <td ><a href="https://ddgksf2013.top/scripts/duan.vip.js"><em>duan.vip.js</em></a></td><td>ddgksf2013</td>
+		<td > 10 </td> <td > <s>端传媒VIP[已失效]</s> </td> <td ><a href="https://ddgksf2013.top/scripts/duan.vip.js"><em>duan.vip.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 <tr>
-		<td > 11 </td> <td > Goodbility会员 </td> <td ><a href="https://ddgksf2013.top/scripts/goodbility.vip.js"><em>goodbility.vip.js</em></a></td><td>ddgksf2013</td>
+		<td > 11 </td> <td > Goodbility会员 </td> <td ><a href="https://ddgksf2013.top/scripts/goodbility.vip.js"><em>goodbility.vip.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
 		<td colspan="5">  </td>
@@ -83,7 +83,7 @@
 		<td > 1 </td> <td > 微信小程序去广告 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/Applet.conf"><em>Applet.conf</em></a></td><td>ddgksf2013</td>
     </tr>
     <tr>
-		<td > 2 </td> <td > <strong>墨鱼去开屏2.0</strong> </td> <td ><a href="https://ddgksf2013.top/rewrite/StartUpAds.conf"><em>StartUpAds.conf</em></a></td><td>ddgksf2013</td>
+		<td > 2 </td> <td > <strong>墨鱼去开屏2.0</strong> </td> <td ><a href="https://ddgksf2013.top/rewrite/StartUpAds.conf"><em>StartUpAds.conf</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
     <tr>
 		<td > 3 </td> <td > 油管广告屏蔽<br><strong><em>视频自动PIP+背景播放</strong></em> </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/YoutubeAds.conf"><em>YoutubeAds.conf</em></a></td><td>divineEngine<br>Maasea</td>  
@@ -98,13 +98,13 @@
 		<td > 6 </td> <td > 百度贴吧去广告 </td> <td ><a href="https://github.com/app2smile/rules/raw/master/module/tieba-qx.conf"><em>Tieba_Ads.conf</em></a></td><td>app2smile</td>  
     </tr>
 	<tr>
-		<td > 7 </td> <td > 百度网盘去广告 </td> <td ><a href="https://ddgksf2013.top/scripts/bdpan.ads.js"><em>bdpan.ads.js</em></a></td><td>ddgksf2013</td>  
+		<td > 7 </td> <td > 百度网盘去广告 </td> <td ><a href="https://ddgksf2013.top/scripts/bdpan.ads.js"><em>bdpan.ads.js</em></a></td><td>ddgksf2013</td>  （链接已失效）
     </tr>
 		<tr>
 		<td > 8 </td> <td > <em>喜马拉雅去广告</em> </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/Ximalaya.conf"><em>XmlyAdBlock.conf</em></a></td><td>ddgksf2013</td>  
     </tr>
 	<tr>
-		<td > 9 </td> <td > 小红书去水印</td> <td ><a href="https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf"><em>XiaoHongShu.conf</em></a></td><td>ddgksf2013</td>  
+		<td > 9 </td> <td > 小红书去水印</td> <td ><a href="https://ddgksf2013.top/rewrite/XiaoHongShuAds.conf"><em>XiaoHongShu.conf</em></a></td><td>ddgksf2013</td>  （链接已失效）
     </tr>
 	<tr>
 		<td > 10 </td> <td > Keep超级净化</td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/KeepAds.conf"><em>KeepAds.conf</em></a></td><td>ddgksf2013</td>  
@@ -137,7 +137,7 @@
 		<td > 19 </td> <td > 起点去广告[卸载重装] </td> <td ><a href="https://raw.githubusercontent.com/app2smile/rules/master/module/qidian.conf"><em>qidian.conf</em></a></td><td>app2smile</td>  
     </tr>
 	<tr>
-		<td > 20 </td> <td > 随手记去广告 </td> <td ><a href="https://ddgksf2013.top/scripts/suishouji.ads.js"><em>SuiShouJi.conf</em></a></td><td>ddgksf2013</td>  
+		<td > 20 </td> <td > 随手记去广告 </td> <td ><a href="https://ddgksf2013.top/scripts/suishouji.ads.js"><em>SuiShouJi.conf</em></a></td><td>ddgksf2013</td>  （链接已失效）
     </tr>
 	<tr>
 		<td > 21 </td> <td > Bing首页简化 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/BingSimplify.conf"><em>BingSimplify.conf</em></a></td><td>ddgksf2013</td>  
@@ -146,7 +146,7 @@
 		<td > 22 </td> <td >[新版失效]<s> 优酷净化[卸载重装]</s> </td> <td ><s> <a href="https://gist.githubusercontent.com/KingShawone/5b431857f8b88acbc7ac2453a21e676a/raw/youku.adblock.js"><em>youku.adblock.js</em></a></s> </td><td>ddgksf2013</td>  
     </tr>
     <tr>
-		<td > 23 </td> <td > <s>百度地图净化[卸载重装]</s> </td> <td ><a href="https://ddgksf2013.top/scripts/bdmap.ads.js"><em><s>baidumap.conf</s></em></a></td><td>ddgksf2013</td>  
+		<td > 23 </td> <td > <s>百度地图净化[卸载重装]</s> </td> <td ><a href="https://ddgksf2013.top/scripts/bdmap.ads.js"><em><s>baidumap.conf</s></em></a></td><td>ddgksf2013</td>  （链接已失效）
     </tr>
 <tr>
 		<td > 24 </td> <td > 皮皮虾净化及去水印 </td> <td ><a href="https://gist.githubusercontent.com/KingShawone/bb1dadbd32f67c68772caebcc70b0a33/raw/pipixia.adblock.js"><em>pipixia.adblock.js</em></a></td><td>Liquor030</td>  
@@ -167,7 +167,7 @@
 		<td > 29 </td> <td > 彩云天气净化 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/CaiYunAds.conf"><em>CaiYunAds.conf</em></a></td><td>ddgksf2013</td> 
     </tr>
 	<tr>
-		<td > 30 </td> <td > <strong>知乎去广告[墨鱼自用版]</strong> </td> <td ><a href="https://ddgksf2013.top/scripts/zhihu.ads.js"><em>Zhihu.Adblock.js</em></a></td><td>ddgksf2013<br>blackmatrix7</td>  
+		<td > 30 </td> <td > <strong>知乎去广告[墨鱼自用版]</strong> </td> <td ><a href="https://ddgksf2013.top/scripts/zhihu.ads.js"><em>Zhihu.Adblock.js</em></a></td><td>ddgksf2013<br>blackmatrix7</td>  （链接已失效）
     </tr>
 	<tr>
 		<td > 31 </td> <td > 贴吧去广告[JQ版] </td> <td ><a href="https://raw.githubusercontent.com/KingShawone/Rewrite/refs/heads/master/AdBlock/TieBaAds.conf"><em>Tieba_Ads.conf</em></a></td><td>ddgksf2013<br>app2smile</td>  
@@ -194,7 +194,7 @@
 		<td > 38 </td> <td > 墨迹天气去广告 </td> <td ><a href="https://raw.githubusercontent.com/KingShawone/Rewrite/refs/heads/master/AdBlock/MoJiWeatherAds.conf"><em>MoJiWeatherAds.conf</em></a></td><td>ddgksf2013</td>  
     </tr>
 <tr>
-		<td > 39 </td> <td > 搜图神器净化 </td> <td ><a href="https://ddgksf2013.top/scripts/soutushenqi.vip.js"><em>soutushenqi.vip.js</em></a></td><td>ddgksf2013</td>  
+		<td > 39 </td> <td > 搜图神器净化 </td> <td ><a href="https://ddgksf2013.top/scripts/soutushenqi.vip.js"><em>soutushenqi.vip.js</em></a></td><td>ddgksf2013</td>  （链接已失效）
     </tr>
 <tr>
 		<td > 40 </td> <td > 淘票票净化 </td> <td ><a href="https://raw.githubusercontent.com/KingShawone/Rewrite/refs/heads/master/AdBlock/TaoPiaoPiaoAds.conf"><em>TaoPiaoPiaoAds.conf</em></a></td><td>ddgksf2013</td>  
@@ -274,7 +274,7 @@
 		<td > 7 </td> <td > 解决Google搜索人机验证 </td> <td ><a href="https://raw.githubusercontent.com/NobyDa/Script/master/QuantumultX/Snippet/GoogleCAPTCHA.snippet"><em>CAPTCHA.snippet</em></a></td><td>NobyDa</td>
     </tr>
 	<tr>
-		<td > 8 </td> <td > 123盘网页去广告 </td> <td ><a href="https://ddgksf2013.top/scripts/123pan.ads.js"><em>123pan.ads.js</em></a></td><td>ddgksf2013</td>
+		<td > 8 </td> <td > 123盘网页去广告 </td> <td ><a href="https://ddgksf2013.top/scripts/123pan.ads.js"><em>123pan.ads.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 </table>
 
@@ -314,7 +314,6 @@
 * 自用机场推荐，[***点我直达***](https://webinv02.sc-aff.cc/auth/register?code=AeyhVB1R) ，建议月付，勿年付
 * 1080P超清IPTV国内[***直播源***](https://live.zbds.top/tv/iptv4.m3u)
 * Clash详细教程 [*Documents.md*](https://docs.cfw.lbyczf.com/contents/quickstart.html) 
-* 墨鱼网盘资源 [*Tg.md*](https://t.me/ddgksf2023): TrollStore、Windows、Cracker.ipa、Android.apk...
 * [***自用优秀Web网站合集***](https://github.com/KingShawone/WebSite)：影视、工具、下载、阅读、Porn...
 * IOS手机端应用推荐[*Appraven.net*](https://appraven.net/collection/37743082)
 * 自用小火箭最简配置[*Shadowrocket.conf*](https://github.com/KingShawone/Profile/raw/master/Shadowrocket.conf)
@@ -322,25 +321,18 @@
 * IOS、Android[TV]、Web、AppleTV观影方案[***Notion.md***](https://ddgksf2013.notion.site/IOS-Android-TV-Web-AppleTV-737275e3de2c4def86196d8c982ef86e?pvs=4)
 * 如何有效减少Android、IOS端应用开屏广告的打扰？~~[*WeChat.web*](https://mp.weixin.qq.com/s/DOwEQs4Z7eFpGWOVAO-2QA)~~ 
 * 一些自用优质安卓APPS [***Awesome-Android-Apps***](https://github.com/KingShawone/Awesome-Android-Apps)
-* 小火箭、Surge用户如何使用脚本 [***How-to-Use***](https://t.me/ddgksf2021/7347)
-* 捷径去IOS应用开屏广告 [***Shoutcut.md***](https://t.me/ddgksf2021/6454)
 * DNS去广告多端适用类似分流去广告 [*18bitNDS*](https://go.18bit.cn/help-docs/help-docs-index.html)
 * EmbyToolBox大全 [*EmbyToolbox*](https://github.com/KingShawone/EmbyToolbox)
 * Shadowrocket [小白使用手册](https://lowertop.github.io/Shadowrocket/)
-* 发电[***@ddgksf2013***](https://t.me/ddgksf2013) 获取财新数据通Pro全文订阅
 * 分享那些能提高生活品质的好物 [***ddgksf2013.top/goods***](https://ddgksf2013.top/goods/)
 
 
-## 7️⃣Telegram 通知频道：
-* 加入[***Cuttlefishの自留地***](https://t.me/ddgksf2021)，第一时间获取最新消息
-* 若有需要去除开屏广告的APP可在[***Google文档***](https://docs.google.com/spreadsheets/d/1HDDSd5uadmqyd0UuBsIJltuRzLdME0P6LuaWPbURgWM) 中反馈
-* 如果你不懂编程或不想折腾，又有相对复杂的功能需求，可以考虑找[***ddgksf2013***](https://t.me/ddgksf2013)`付费定制`
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 8️⃣特别感谢：
 
-以下排名不分先后，如有遗漏可联系[*@ddgksf2013*](https://t.me/ddgksf2013_bot)
+以下排名不分先后，如有遗漏可联系[*@KingShawone*](https://github.com/KingShawone)
 
 [*@Blackmatrix7*](https://github.com/blackmatrix7/ios_rule_script) [*@DivineEngine*](https://github.com/DivineEngine) [*@App2smile*](https://github.com/app2smile/rules)  [*@Peng-YM*](https://github.com/Peng-YM) [*@Nick-workflow*](https://github.com/Nick-workflow) [*@KOP-XIAO*](https://github.com/KOP-XIAO) [*@NobyDa*](https://github.com/NobyDa) [*@Neurogram-R*](https://github.com/Neurogram-R) [*@yjqiang*](https://github.com/yjqiang) [*@O7Y0*](https://github.com/O7Y0) [*@Choler*](https://github.com/Choler) [*@id77*](https://github.com/id77) [*@zmqcherish*](https://github.com/zmqcherish) [*@Qure*](https://github.com/Koolson/Qure) [*@Orz-3*](https://github.com/Orz-3) [*@kyle*](https://github.com/Xirou) [*@HotKids*](https://github.com/hotKids) [*@langkach*](https://github.com/langkhach270389) [*@lxk0301*](https://github.com/lxk0301) [*@zqzess*](https://github.com/zqzess/rule_for_quantumultX) [*@Anti-AD*](https://github.com/privacy-protection-tools/anti-AD) [*@VirgilClyne*](https://github.com/VirgilClyne/iRingo#iringo) [*@zZPiglet*](https://github.com/zZPiglet/Task/tree/master) [*@Chavyleung*](https://github.com/chavyleung) [*@tugepaopao*](https://github.com/tugepaopao/Image-Storage) [*@Yuanxsxs*](https://github.com/Yuanxsxs) [*@LovedGM*](https://github.com/LovedGM/Quantumult-X-TuBiao) [*@Semporia*](https://github.com/Semporia) [*@Koolson*](https://github.com/Koolson)
 
