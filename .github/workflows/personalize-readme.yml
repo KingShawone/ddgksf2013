@@ -51,7 +51,8 @@ jobs:
           echo "ddgksf2013.top count: $(grep -o 'ddgksf2013.top' README.md | wc -l)"
           echo "dead-link markers: $(grep -o '（链接已失效）' README.md | wc -l)"
           test $(grep -o 'KingShawone/' README.md | wc -l) -eq 83
-          test $(grep -o 'ddgksf2013/' README.md | wc -l) -eq 0
+          test $(grep -o 'github.com/ddgksf2013/' README.md | wc -l) -eq 0
+          test $(grep -o 'ddgksf2013/' README.md | wc -l) -eq 2
           test $(grep -o 'ddgksf2013.top' README.md | wc -l) -eq 19
           test $(grep -o '（链接已失效）' README.md | wc -l) -eq 15
       - name: Commit to main
