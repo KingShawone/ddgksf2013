@@ -2,7 +2,7 @@
 [![Fork](https://img.shields.io/github/forks/KingShawone/ddgksf2013)](https://github.com/KingShawone/KingShawone/network/members)
 [![Commit](https://img.shields.io/github/commit-activity/m/KingShawone/ddgksf2013?label=Commits)](https://github.com/KingShawone/KingShawone/commits/master)
 [![Issues](https://img.shields.io/github/issues/KingShawone/ddgksf2013)](https://github.com/KingShawone/KingShawone/issues)
-[![](https://img.shields.io/github/last-commit/KingShawone/ddgksf2013)](https://github.com/ddgksf2013)
+[![](https://img.shields.io/github/last-commit/KingShawone/ddgksf2013)](https://github.com/KingShawone/ddgksf2013)
 [![](https://img.shields.io/github/followers/KingShawone?label=follow&style=social)](https://github.com/KingShawone)
 
 > 本库为 KingShawone 的个人备份，原作者为 ddgksf2013（墨鱼）；资源链接已指向本账号下的 fork。
@@ -55,7 +55,7 @@
 		<td > 4 </td> <td ><strong>酷我SVIP+净化</strong> </td> <td ><a href="https://ddgksf2013.top/scripts/kkmusic.vip.js"><em>kuwomusic.vip.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
-		<td > 5 </td> <td > <s>财新周刊VIP</s><br>官方停止运营 </td> <td ><a href="https://github.com/KingShawone/MoYu/raw/master/CaiXinZhouKanProCrack.js"><em>CXZK.vip.js</em></a></td><td>ddgksf2013</td>
+		<td > 5 </td> <td > <s>财新周刊VIP</s><br>官方停止运营 </td> <td ><a href="https://github.com/KingShawone/MoYu/raw/master/CaiXinZhouKanProCrack.js"><em>CXZK.vip.js</em></a></td><td>ddgksf2013</td>（链接已失效）
     </tr>
 	<tr>
 		<td > 6 </td> <td > Nicegram高级版<br> </td> <td ><a href="https://ddgksf2013.top/scripts/nicegram.vip.js"><em>Nicegram.pro.js</em></a></td><td>ddgksf2013</td>（链接已失效）
@@ -143,13 +143,13 @@
 		<td > 21 </td> <td > Bing首页简化 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/BingSimplify.conf"><em>BingSimplify.conf</em></a></td><td>ddgksf2013</td>  
     </tr>
 	<tr>
-		<td > 22 </td> <td >[新版失效]<s> 优酷净化[卸载重装]</s> </td> <td ><s> <a href="https://gist.githubusercontent.com/KingShawone/5b431857f8b88acbc7ac2453a21e676a/raw/youku.adblock.js"><em>youku.adblock.js</em></a></s> </td><td>ddgksf2013</td>  
+		<td > 22 </td> <td >[新版失效]<s> 优酷净化[卸载重装]</s> </td> <td ><s> <a href="https://gist.githubusercontent.com/ddgksf2013/5b431857f8b88acbc7ac2453a21e676a/raw/youku.adblock.js"><em>youku.adblock.js</em></a></s> </td><td>ddgksf2013</td>  
     </tr>
     <tr>
 		<td > 23 </td> <td > <s>百度地图净化[卸载重装]</s> </td> <td ><a href="https://ddgksf2013.top/scripts/bdmap.ads.js"><em><s>baidumap.conf</s></em></a></td><td>ddgksf2013</td>  （链接已失效）
     </tr>
 <tr>
-		<td > 24 </td> <td > 皮皮虾净化及去水印 </td> <td ><a href="https://gist.githubusercontent.com/KingShawone/bb1dadbd32f67c68772caebcc70b0a33/raw/pipixia.adblock.js"><em>pipixia.adblock.js</em></a></td><td>Liquor030</td>  
+		<td > 24 </td> <td > 皮皮虾净化及去水印 </td> <td ><a href="https://gist.githubusercontent.com/ddgksf2013/bb1dadbd32f67c68772caebcc70b0a33/raw/pipixia.adblock.js"><em>pipixia.adblock.js</em></a></td><td>Liquor030</td>  
     </tr>
 	<tr>
 		<td > 25 </td> <td > 什么值得买 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/SmzdmAds.conf"><em>smzdmAds.conf</em></a></td><td>blackmatrix7<br>ddgksf2013</td>  
@@ -161,7 +161,7 @@
 		<td > 27 </td> <td > 滴滴出行 </td> <td ><a href="https://raw.githubusercontent.com/ZenmoFeiShi/Qx/main/Didichuxing.snippet"><em>Didichuxing.snippet</em></a></td><td>ZenmoFeiShi</td>  
     </tr>
 	<tr>
-		<td > 28 </td> <td > 黑木耳去广告 </td> <td ><a href="https://gist.githubusercontent.com/KingShawone/d3a5059645378a05861d6ba18e2fda4c/raw/cmsAdblock.js"><em>cmsAdblock.js</em></a></td><td>Yswag<br>ddgksf2013</td>
+		<td > 28 </td> <td > 黑木耳去广告 </td> <td ><a href="https://gist.githubusercontent.com/ddgksf2013/d3a5059645378a05861d6ba18e2fda4c/raw/cmsAdblock.js"><em>cmsAdblock.js</em></a></td><td>Yswag<br>ddgksf2013</td>
     	</tr>
      <tr>
 		<td > 29 </td> <td > 彩云天气净化 </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/AdBlock/CaiYunAds.conf"><em>CaiYunAds.conf</em></a></td><td>ddgksf2013</td> 
@@ -234,7 +234,7 @@
 		<td > 8 </td> <td > UposRedirect </td> <td ><a href="https://github.com/KingShawone/Rewrite/raw/master/Function/UposRedirect.conf"><em>UposRedirect.conf</em></a></td><td>ddgksf2013</td>
     </tr>
 	<tr>
-		<td > 9 </td> <td > <s>阿里云盘倍速</s> </td> <td ><a href="https://gist.githubusercontent.com/KingShawone/f4752e632fd3375ea2811985c5b635dc/raw/alicloud.js"><em>alicloud.js</em></a></td><td>ddgksf2013</td>
+		<td > 9 </td> <td > <s>阿里云盘倍速</s> </td> <td ><a href="https://gist.githubusercontent.com/ddgksf2013/f4752e632fd3375ea2811985c5b635dc/raw/alicloud.js"><em>alicloud.js</em></a></td><td>ddgksf2013</td>
     </tr>
 	<tr>
 		<td > 10 </td> <td > Spotify歌词翻译 </td> <td ><a href="https://raw.githubusercontent.com/app2smile/rules/master/js/spotify-lyric.js"><em>spotify-lyric.js</em></a></td><td>app2smile</td>
@@ -278,7 +278,7 @@
     </tr>
 </table>
 
-> 更多的重写请参考 [*@ddgksf2013*](https://github.com/ddgksf2013) 提供的 [***Quantumult X 重写配置***](https://github.com/KingShawone/Rewrite/tree/master)
+> 更多的重写请参考 [*@KingShawone*](https://github.com/KingShawone) 提供的 [***Quantumult X 重写配置***](https://github.com/KingShawone/Rewrite/tree/master)
 
 ## 4️⃣QuantumultX 脚本Task：
 - [x] QX每日色图脚本 [*setu.js*](https://github.com/KingShawone/Scripts/raw/master/setu.js)
@@ -286,7 +286,7 @@
 - [x] 同程旅行小程序签到 [*tclx.js*](https://github.com/KingShawone/Scripts/raw/master/tclx.js)
 - [x] 书香门第网页签到 [*sxmd.js*](https://github.com/KingShawone/Scripts/raw/master/shuxiangmendi.js)
 - [x] 每天60s读懂世界 [*60s.js*](https://github.com/KingShawone/Scripts/raw/master/60s.js)
-- [x] Glados签到 [*glados.js*](https://gist.githubusercontent.com/KingShawone/32b3d37d78433a34370cbfb69780160d/raw/glados.js)
+- [x] Glados签到 [*glados.js*](https://gist.githubusercontent.com/ddgksf2013/32b3d37d78433a34370cbfb69780160d/raw/glados.js)（链接已失效）
 - [x] 携程旅行自动签到 [*ctrip.js*](https://raw.githubusercontent.com/KingShawone/Scripts/refs/heads/master/ctrip.js)
 > 更多的签到脚本请参考 [*@Chavyleung*](https://github.com/chavyleung) 提供的 [***Quantumult X 签到脚本***](https://github.com/chavyleung/scripts/blob/master/QuantumultX_Remote_Task.conf)
 
@@ -305,7 +305,7 @@
 | 8 | [姿势图标库](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FLovedGM%2FQuantumult-X-TuBiao%2Fmain%2Fzishi-cs.json%22%0A%5D) | LovedGM | 
 | 9 | [Semporia库 ](https://quantumult.app/x/open-app/ui?module=gallery&type=icon&action=add&content=%5B%0A%20%20%20%20%22https%3A%2F%2Fraw.githubusercontent.com%2FSemporia%2FHand-Painted-icon%2Fmaster%2FSemporia.json%22%0A%5D) | Semporia |
 
-> 更多的图标订阅请参考 [*@ddgksf2013*](https://github.com/ddgksf2013) 集合的 [***Quantumult X 图标库***](https://github.com/KingShawone/Icon/blob/master/README.md)
+> 更多的图标订阅请参考 [*@KingShawone*](https://github.com/KingShawone) 集合的 [***Quantumult X 图标库***](https://github.com/KingShawone/Icon/blob/master/README.md)
 
 ## 6️⃣Awesome Resource：
 * QuantumultX测试版[***更新日志***](https://github.com/KingShawone/Profile/raw/master/QX_TestFlight_Update.log)
